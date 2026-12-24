@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, Gha 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Poppins', sans-serif; background: #fffaf2; color: #23352c; }
+    .serif { font-family: 'DM Serif Display', serif; }
+    .hero-bg { background: linear-gradient(180deg, rgba(12,42,31,.40), rgba(12,42,31,.82)), url('https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=2000&q=85') center/cover; }
+    .gold { color: #f4d58d; }
+    .paper { background: #fffdf8; }
+    .photo-card img { transition: transform .7s ease; }
+    .photo-card:hover img { transform: scale(1.06); }
+    .snow { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .snow span { position: absolute; top: -10px; color: #fff; opacity: .8; animation: fall linear infinite; }
+    @keyframes fall { to { transform: translateY(110vh) rotate(360deg); } }
+    .glow { text-shadow: 0 0 22px rgba(255,225,160,.45); }
+    .gift { animation: bob 2.8s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-9px) rotate(2deg); } }
+    .reveal { display: none; }
+    .reveal.show { display: block; animation: appear .7s ease both; }
+    @keyframes appear { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='86'%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <main>
+    <!-- HERO: Change the name below -->
+    <section class="hero-bg relative min-h-[92vh] flex items-center justify-center text-center text-white px-6 py-20">
+      <div class="snow" id="snow"></div>
+      <div class="relative z-10 max-w-3xl">
+        <p class="uppercase tracking-[.35em] text-xs sm:text-sm mb-6 gold">A little Christmas surprise for you</p>
+        <div class="text-5xl mb-5 glow">✦ ❄ ✦</div>
+        <h1 class="serif text-6xl sm:text-8xl leading-[1.05] glow">Merry<br>Christmas</h1>
+        <p class="mt-7 text-lg sm:text-2xl font-light">To my favorite person, <span class="gold font-semibold">Gha</span> 🌸</p>
+        <p class="mt-4 text-sm sm:text-base text-white/85 max-w-xl mx-auto">This little website is made with love, just to make your Christmas a little more special.</p>
+        <button id="openMessageBtn" class="btn border-0 rounded-full mt-9 px-8 bg-[#f4d58d] text-[#19372b] hover:bg-[#ffe7ad]">Open your surprise <span class="material-symbols-rounded">favorite</span></button>
+      </div>
+      <div class="absolute bottom-8 left-0 right-0 text-center text-white/70 text-xs tracking-[.2em]">SCROLL DOWN FOR A LITTLE LOVE</div>
+    </section>
+
+    <section id="message" class="reveal px-6 py-20 sm:py-28">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="uppercase tracking-[.3em] text-xs text-[#b7833e] font-semibold">A message from my heart</p>
+        <h2 class="serif text-4xl sm:text-6xl mt-4 text-[#234b38]">For you, always.</h2>
+        <div class="text-4xl my-7">🎄 🌸 🎁</div>
+        <div class="paper rounded-[2rem] shadow-xl shadow-[#35533b]/10 p-7 sm:p-12 border border-[#eee4d3]">
+          <p class="text-[#526258] leading-8 sm:text-lg">
+            Happy kaayo ko, Gha, nga naabot ta ani nga point. Happy first Christmas sa atoa, Gha! Unta naa ko diha karon para ma-hug tika ug ma-kiss, but I'm sooooo far away. 😭 Even though we're far from each other, I'm still so happy nga niabot ka sa akong life. You make my days brighter, and I'm really thankful nga naa ka.
+          </p>
+          <p class="text-[#526258] leading-8 sm:text-lg mt-5">
+            Merry Christmas, Gha! I may not have the perfect gift or the fanciest words, but I want you to know how thankful I am to have you in my life. You make ordinary days feel special, and your smile is one of my favorite things.
+          </p>
+          <p class="text-[#526258] leading-8 sm:text-lg mt-5">
+            I hope this season brings you peace, happiness, and everything your heart has been wishing for. No matter how busy life gets, I hope we keep making beautiful memories together. I can't wait for the day nga dili na ta mag-miss sa hugs and kisses because we'll finally be together.
+          </p>
+          <p class="serif text-3xl sm:text-4xl text-[#b7833e] mt-8">I love you gha🌸🍀 Always and forever yours. 💛❤🌹🌹🌹</p>
+          <p class="text-xs tracking-widest text-[#89968c] mt-5 uppercase">— Your person</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#173c2d] text-white px-6 py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+          <p class="uppercase tracking-[.3em] text-xs gold font-semibold">Little moments, big memories</p>
+          <h2 class="serif text-4xl sm:text-6xl mt-4">A Christmas Gallery</h2>
+          <p class="text-white/65 mt-4">A few beautiful things that remind me of this season — and you.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <figure class="photo-card overflow-hidden rounded-3xl relative h-80">
+            <img class="w-full h-full object-cover" src="imgs/a.jpg" alt="Our photo A">
+            <figcaption class="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-black/70 to-transparent">A season full of warmth ✨</figcaption>
+          </figure>
+          <figure class="photo-card overflow-hidden rounded-3xl relative h-80">
+            <img class="w-full h-full object-cover" src="imgs/b.jpg" alt="Our photo B">
+            <figcaption class="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-black/70 to-transparent">Sweet little moments 🎁</figcaption>
+          </figure>
+          <figure class="photo-card overflow-hidden rounded-3xl relative h-80 sm:col-span-2 lg:col-span-1">
+            <img class="w-full h-full object-cover" src="imgs/c.jpg" alt="Our photo C">
+            <figcaption class="absolute bottom-0 inset-x-0 p-5 bg-gradient-to-t from-black/70 to-transparent">More memories with you 🌸</figcaption>
+          </figure>
+        </div>
+        <p class="text-center text-white/55 text-xs mt-7">You can replace these sample photos with your own pictures together.</p>
+      </div>
+    </section>
+
+    <section class="px-6 py-20 sm:py-28 text-center">
+      <div class="max-w-2xl mx-auto">
+        <div class="gift text-7xl mb-7">🎁</div>
+        <p class="uppercase tracking-[.3em] text-xs text-[#b7833e] font-semibold">One last surprise</p>
+        <h2 class="serif text-4xl sm:text-6xl text-[#234b38] mt-4">A little wish for us</h2>
+        <p class="text-[#657269] leading-7 mt-5">Tap the gift and see what I want to wish for us this Christmas.</p>
+        <button id="giftButton" class="btn border-0 rounded-full mt-8 px-9 bg-[#b52f3b] hover:bg-[#982630] text-white">Open my gift <span class="material-symbols-rounded">redeem</span></button>
+        <div id="giftMessage" class="reveal paper border border-[#eee4d3] rounded-3xl p-8 mt-8 shadow-lg">
+          <div class="text-4xl mb-4">🌟</div>
+          <p class="serif text-3xl text-[#234b38]">My wish is simple...</p>
+          <p class="text-[#526258] leading-8 mt-4">More laughter, more adventures, more hugs, and more Christmas seasons with you. Whatever comes next, I hope we face it together, one happy day at a time. Dili unta ka sumhan nako, Gha. I love you ghaa. 🌸</p>
+          <p class="serif text-2xl text-[#b7833e] mt-5">You are my favorite gift. 🌸</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-[#102b21] text-center text-white/75 px-6 py-10">
+      <div class="text-2xl mb-3">❄️ 🎄 🌸</div>
+      <p class="serif text-2xl text-white">Merry Christmas, Gha</p>
+      <p class="text-xs mt-3 tracking-widest uppercase text-white/45">Made with love, just for you</p>
+      <p class="text-[11px] mt-6 text-white/35">© 2026 • A little page made from the heart</p>
+    </footer>
+  </main>
+
+  <script>
+    // Falling snow decoration
+    const snow = document.getElementById('snow');
+    for (let i = 0; i < 34; i++) {
+      const flake = document.createElement('span');
+      flake.textContent = '❄';
+      flake.style.left = Math.random() * 100 + '%';
+      flake.style.fontSize = (10 + Math.random() * 15) + 'px';
+      flake.style.animationDuration = (7 + Math.random() * 10) + 's';
+      flake.style.animationDelay = (-Math.random() * 12) + 's';
+      snow.appendChild(flake);
+    }
+
+    // Keep the love letter hidden until the surprise button is clicked
+    document.getElementById('openMessageBtn').addEventListener('click', () => {
+      const message = document.getElementById('message');
+      message.classList.add('show');
+      message.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.getElementById('openMessageBtn').textContent = 'Your message is open 🌸';
+    });
+
+    // Gift reveal
+    document.getElementById('giftButton').addEventListener('click', () => {
+      document.getElementById('giftMessage').classList.add('show');
+      document.getElementById('giftButton').textContent = 'Your gift is open 🌸';
+    });
+  </script>
+</body>
+</html>
